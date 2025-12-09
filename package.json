@@ -1,0 +1,17 @@
+{
+  "name": "video-player-project",
+  "version": "1.0.0",
+  "description": "video player ",
+  "keywords": [
+    "javascript",
+    "node",
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "Mayukh Sarkar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
